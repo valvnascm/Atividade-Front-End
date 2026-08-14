@@ -1,3 +1,3 @@
 # Atividade-Front-End
 
-Ainda não tenho ideia de como será meu projeto professor. KKKK
+Atividade para subir um o código p/ um repositório!
